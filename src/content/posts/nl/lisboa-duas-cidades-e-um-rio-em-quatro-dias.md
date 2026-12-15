@@ -6,7 +6,7 @@ lang: nl
 translationKey: "lisboa-duas-cidades-e-um-rio-em-quatro-dias"
 category: "Viagem"
 tags: ["Lisboa","Roteiro","Alfama","Belem","Tejo","Viagens"]
-cover: "/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-2.jpg"
+cover: "/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-3.jpg"
 coverAlt: "Lissabon: twee steden en een rivier in vier dagen"
 featured: false
 author: "Redacao Rota Aberta"
@@ -24,7 +24,7 @@ Het directe gevolg van deze urgentie is het afwijken van het natuurlijke ritme v
 2. Beperk tot twee grote zones per dag, zodat je bij elke halte minimaal twee vrije uren hebt om de lokale omgeving op te nemen zonder op de klok te kijken.
 3. Vervang ondergronds vervoer door wandelroutes langs de rivier, waarbij de rivierbries en de geleidelijke overgang tussen de oude indeling en moderne stedelijke interventie wordt opgeslokt.
 
-![Illustratieve kaart van de vierdaagse route naar Lissabon](/media/2026/12/nano-1797286533005-01-2.webp "Vierdaagse routekaart")
+![Illustratieve kaart van de vierdaagse route naar Lissabon](/media/2026/12/nano-1797286533005-01-3.webp "Vierdaagse routekaart")
 
 ## Dag 1 — De rivier en de Baixa
 
@@ -32,35 +32,35 @@ De eerste dag van ons langzame reisschema begint bij het gerenoveerde South and 
 
 Hier kunnen reizigers rustig genieten van een kop koffie terwijl ze de stroom van de rivier bekijken, zodat de geest wordt voorbereid om zonder haast of strakke schema's langs de oever te wandelen en de ochtendsfeer langs de rivier op te snuiven.
 
-![South en Southeast River Stations](/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-2.jpg "Zuid- en Zuidoost-rivierstation, in Terreiro do Paço.")
+![Zuid- en Zuidoost-rivierstations](/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-3.jpg "Zuid- en Zuidoost-rivierstation, in Terreiro do Paço.")
 
 Direct daarna leidt de wandeling rechtstreeks naar het monumentale Praça do Comércio en het historische Cais das Colunas, waar de stad ruimhartig opent naar de uitgestrekte rivier via twee oude pilaren. Zitten op de stenen trappen aan het water laat je de bries van de Taag voelen en meteen begrijpen hoe belangrijk boten en rivierhandel altijd zijn geweest voor de identiteit en het eeuwenoude dagelijks leven van Lissabon.
 
-![Augusta Street](/media/2026/12/.trashed-1799616987-IMG_20261211_113542959_HDR_AE-2.jpg "Rua Augusta, tussen Terreiro do Paço en Rossio.")
+![Augustusstraat](/media/2026/12/.trashed-1799616987-IMG_20261211_113542959_HDR_AE-3.jpg "Rua Augusta, tussen Terreiro do Paço en Rossio.")
 
 Bij het betreden van Baixa Pombalina via de imposante Rua Augusta zijn er perfect rechte en vlakke straten die uitnodigen tot een ontspannen wandeling naar de prachtige triomfboog die het plein kroont. Deze geometrische en regelmatige stedenbouw, strikt bedacht na de tragische aardbeving van 1755, staat in fascinerend contrast met het middeleeuwse labyrint dat in de daaropvolgende dagen in andere delen van de stad zou worden ontdekt.
 
-![Ribeira das Naus Pier](/media/2026/12/.trashed-1799616989-IMG_20261211_102501078_HDR_AE-2.jpg "Pier van Ribeira das Naus, met het kasteel op de achtergrond.")
+![Ribeira das Naus-pier](/media/2026/12/.trashed-1799616989-IMG_20261211_102501078_HDR_AE-3.jpg "Pier van Ribeira das Naus, met het kasteel op de achtergrond.")
 
 Verder langs de rivierroute onthult het Dock of the Navy een dynamisch landschap, gekenmerkt door traditionele boten, de moderne cruiseterminal en de brug die de oostelijke horizon definieert. Deze plek illustreert hoe de waterkant van de hoofdstad zichzelf heeft heruitgevonden, nieuwe dynamieken omarmt zonder de historische verbinding met de bevaarbare wateren die de metropool omgeven te verliezen.
 
-![Graffiti op de steiger](/media/2026/12/.trashed-1799617002-IMG_20261211_102545958_HDR_AE-2.jpg "Graffiti op de kade, onderweg naar Jardim do Tabaco.")
+![Graffiti op de steiger](/media/2026/12/.trashed-1799617002-IMG_20261211_102545958_HDR_AE-3.jpg "Graffiti op de kade, onderweg naar Jardim do Tabaco.")
 
 Aan het eind van de middag loopt de route rustig richting Cais do Sodré en de Santo Amaro-steiger, strategisch gelegen onder de imposante brug 25 de Abril. Terwijl de zon langzaam ondergaat boven de rivier en het water goudkleurig kleurt, eindigt de dag met een typische maaltijd in een plaatselijke taverne, waarbij je geniet van een smakelijke gegrilde zwaardvis en zwaardvis.
 
-![Tobacco Garden Dock](/media/2026/12/.trashed-1799617009-IMG_20261211_102707307_HDR_AE-2.jpg "Jardim do Tabaco-dok, met het Pantheon op de achtergrond.")
+![Tabakstuindok](/media/2026/12/.trashed-1799617009-IMG_20261211_102707307_HDR_AE-3.jpg "Jardim do Tabaco-dok, met het Pantheon op de achtergrond.")
 
 Om de ervaring van de eerste dag te verdiepen, is het de moeite waard om een concreet gevolg van deze stedelijke oversteek te beschrijven: de fysieke en zintuiglijke overgang tussen de strikte geometrie van Baixa en de maritieme drukte van Cais do Sodré.
 
-![Handelsplein](/media/2026/12/IMG_20260425_131658406_HDR_AE-2.jpg "Handelsplein.")
+![Handelsplein](/media/2026/12/IMG_20260425_131658406_HDR_AE-3.jpg "Handelsplein.")
 
 Een praktisch voorbeeld van deze dynamiek is direct na het oversteken van de Rua Augusta, wanneer bezoekers besluiten de orthogonale route te verlaten en de Rua da Rosa of Rua de São Paulo op te gaan, waarbij ze getuige zijn van de onmiddellijke transformatie van de traditionele haberniturenwinkel en eeuwenoude hoedenwinkel naar hedendaagse gastronomische markten, zoals de beroemde Mercado da Ribeira.
 
-![Kolomkade](/media/2026/12/IMG_20260425_131947312_HDR_AE-2.jpg "Cais das Colunas.")
+![Kolomkade](/media/2026/12/IMG_20260425_131947312_HDR_AE-3.jpg "Cais das Colunas.")
 
 Deze transformatie betekent geen breuk, maar eerder een natuurlijke evolutie van de rivieras, waar de oude kurk- en vismagazijnen zijn omgebouwd tot centra van culinaire innovatie zonder ooit de fysieke nabijheid van de banden van de stamhoofden te verliezen die de twee oevers van de monding blijven verbinden. De wandeling langs de Ribeira das Naus illustreert deze symbiose perfect.
 
-![Meeuwen op de steiger](/media/2026/12/IMG_20260425_134208186_HDR_AE-2.jpg "Meeuwen op de pier, naast de Taag.")
+![Meeuwen op de steiger](/media/2026/12/IMG_20260425_134208186_HDR_AE-3.jpg "Meeuwen op de pier, naast de Taag.")
 
 De oude scheepswerf waar de karavels van de Discoveries werden gebouwd, is tegenwoordig uitgegroeid tot een uitgestrekt stedelijk gazon waar inwoners en bezoekers van Lissabon dezelfde rustruimte delen, met hun voeten bijna het water raken bij hoogwater. Deze verandering in stedelijk grondgebruik heeft een directe consequentie gehad voor het gedrag van burgers: het herstel van de rivieroever als een echte buitenwoonkamer.
 
@@ -100,15 +100,15 @@ Aan het einde van deze tweede dag vertaalt fysieke vermoeidheid in de benen zich
 
 De uitzichtpunten van Alfama zijn voortgekomen uit de oude militaire vestingwerken en middeleeuwse uitkijkpunten over de Taag. Met stedelijke ontwikkeling en wederopbouw na de aardbeving werden deze verdedigingsbolwerken omgevormd tot openbare ruimtes voor bevoorrechte contemplatie.
 
-![Kasteel São Jorge](/media/2026/12/.trashed-1799698265-IMG_20261212_111526153_HDR_AE-2.jpg "Kasteel São Jorge, gezien vanaf de Alfama-heuvel.")
+![Kasteel São Jorge](/media/2026/12/.trashed-1799698265-IMG_20261212_111526153_HDR_AE-3.jpg "Kasteel São Jorge, gezien vanaf de Alfama-heuvel.")
 
-![Groene muziekpadawan met muurschildering](/media/2026/12/.trashed-1799698265-IMG_20261212_111841188_HDR_AE-2.jpg "Groene muziektent met muurschildering, in Alfama.")
+![Groene muziekpadawan met muurschildering](/media/2026/12/.trashed-1799698265-IMG_20261212_111841188_HDR_AE-3.jpg "Groene muziektent met muurschildering, in Alfama.")
 
-![Alfama Street](/media/2026/12/.trashed-1799698265-IMG_20261212_114400666_HDR_AE-2.jpg "Alfamastraat met tegels.")
+![Alfamastraat](/media/2026/12/.trashed-1799698265-IMG_20261212_114400666_HDR_AE-3.jpg "Alfamastraat met tegels.")
 
-![Muurschildering door Argentina Santos](/media/2026/12/.trashed-1799698267-IMG_20261212_120353569_HDR_AE-2.jpg "Muurschildering gewijd aan fadozanger Argentina Santos.")
+![Muurschildering door Argentina Santos](/media/2026/12/.trashed-1799698267-IMG_20261212_120353569_HDR_AE-3.jpg "Muurschildering gewijd aan fadozanger Argentina Santos.")
 
-![Cruiseschip gezien vanaf Alfama](/media/2026/12/IMG_20261212_114905320_HDR_AE-2.jpg "Cruiseschip gezien vanuit Alfama.")
+![Cruiseschip gezien vanaf Alfama](/media/2026/12/IMG_20261212_114905320_HDR_AE-3.jpg "Cruiseschip gezien vanuit Alfama.")
 
 ## Dag 3 — Belém
 
@@ -144,39 +144,39 @@ Een praktisch voorbeeld van deze symbiose is te zien bij schemering, wanneer tie
 
 Deze langzame afsluiting van de reis laat zien dat Belém zich niet uitput in de statische beschouwing van monumenten uit het verleden, maar juist fungeert als een levend laboratorium waar het Manuelijnse erfgoed dagelijks in dialoog staat met de architectonische en culturele hedendaagse cultuur van Lissabon, wat bewijst dat de rivier nog steeds de grote meester is van de stedelijke identiteit van de Portugese hoofdstad.
 
-![Empire Square Garden](/media/2026/12/.trashed-1799864640-IMG_20261214_145232857_HDR_AE-2.jpg "Jardim da Praça do Império, met de zeepaardjes.")
+![Empire Square-tuin](/media/2026/12/.trashed-1799864640-IMG_20261214_145232857_HDR_AE-3.jpg "Jardim da Praça do Império, met de zeepaardjes.")
 
-![Belém Dock](/media/2026/12/.trashed-1799864641-IMG_20261214_150407163_HDR_AE-2.jpg "Dok van Belém.")
+![Belém-dok](/media/2026/12/.trashed-1799864641-IMG_20261214_150407163_HDR_AE-3.jpg "Dok van Belém.")
 
-![Brug van 25 april](/media/2026/12/.trashed-1799864659-IMG_20261214_151008859_HDR_AE-2.jpg "25 de Abril-brug, uitzicht op Belém.")
+![Brug van 25 april](/media/2026/12/.trashed-1799864659-IMG_20261214_151008859_HDR_AE-3.jpg "25 de Abril-brug, uitzicht op Belém.")
 
-![Patroon van ontdekkingen](/media/2026/12/IMG_20261214_150154752_HDR_AE-2.jpg "Monument voor de ontdekkingen.")
+![Patroon van ontdekkingen](/media/2026/12/IMG_20261214_150154752_HDR_AE-3.jpg "Monument voor de ontdekkingen.")
 
 ## Dag 4 — Het nieuwe Lissabon
 
 De laatste dag van ons reisschema brengt ons rechtstreeks naar het hedendaagse Lissabon en de bredere horizonten die zich openen bij de monding van de grote rivier. We begonnen heel vroeg bij Parque das Nações, het oostelijke gebied dat het oude industriële gebied van Expo 98 transformeerde tot een centrum van moderne architectuur, grote groene ruimtes en ontspannen promenades langs de rivier.
 
-![Vasco da Gama-brug](/media/2026/12/.trashed-1799801547-IMG_20261213_154522011_HDR_AE-2.jpg "Vasco da Gama-brug, gezien vanaf Parque das Nações.")
+![Vasco da Gama-brug](/media/2026/12/.trashed-1799801547-IMG_20261213_154522011_HDR_AE-3.jpg "Vasco da Gama-brug, gezien vanaf Parque das Nações.")
 
 Hier bieden de grootsheid van de Vasco da Gama-toren en de lichtheid van de kabelbaan een totaal ander perspectief dan wat we in de steile steegjes van Alfama in voorgaande dagen aantrofden.
 
 Als we de route door hetzelfde oostelijke gebied voortzetten, strekt de imposante Vasco da Gama-brug zich als een eindeloze lijn over het water van de Teag uit die het landschap naar het noordoosten lijkt af te sluiten en de oevers met indrukwekkende techniek verbindt.
 
-![Parque das Nações](/media/2026/12/.trashed-1799801554-IMG_20261213_161319069_HDR_AE-2.jpg "Parque das Nações, met de torens en de gele bol.")
+![Parque das Nações](/media/2026/12/.trashed-1799801554-IMG_20261213_161319069_HDR_AE-3.jpg "Parque das Nações, met de torens en de gele bol.")
 
 Deze open setting staat in direct contrast met het volgende bezoek aan het Colombo Shopping Center, een van de grootste commerciële en recreatieve ruimtes op het Iberisch Schiereiland, waar kunstverlichting, internationale winkels en roltrappen de meest stedelijke en consumentistische kant van de moderne hoofdstad onthullen.
 
-![Carcavelos Strand](/media/2026/12/IMG_20260505_125456778_HDR_AE-2.jpg "Carcavelos-strand.")
+![Carcavelos Strand](/media/2026/12/IMG_20260505_125456778_HDR_AE-3.jpg "Carcavelos-strand.")
 
 Om de middag en de vierdaagse cyclus af te sluiten, namen we de gebruikelijke route richting de Cascais-lijn, met stops op Carcavelos of Oeiras Beach om dezelfde Atlantische wind te voelen die
 
 Zeevaarders staken de grens over in de 16e eeuw.
 
-![Colombo Winkelcentrum](/media/2026/12/IMG_20260507_114302048_HDR_AE-2.jpg "Colombo-winkelcentrum.")
+![Colombo Winkelcentrum](/media/2026/12/IMG_20260507_114302048_HDR_AE-3.jpg "Colombo-winkelcentrum.")
 
 Zitten op het terras met de oceaan voor je en de ondergaande zon nodigt je uit om van een moment van absolute rust te genieten en zo onze reis langs beide kanten van de Portugese hoofdstad af te sluiten.
 
-![Parque das Nações kabelbaan](/media/2026/12/IMG_20260508_150859412_HDR_AE-2.jpg "Kabelbaan Parque das Nações, met de Vasco da Gama-brug.")
+![Kabelbaan Nations Park](/media/2026/12/IMG_20260508_150859412_HDR_AE-3.jpg "Kabelbaan Parque das Nações, met de Vasco da Gama-brug.")
 
 De vierde dag onthult de architectonische moderniteit van Lissabon verder met een lang bezoek aan het Oceanarium, waar de mariene diepten tot leven komen in het hart van Parque das Nações. Deze kolossale structuur brengt bezoekers dichter bij wereldwijde oceaanecosystemen via gigantische tanks die milieubewustzijn en het behoud van de zeeën bevorderen.
 

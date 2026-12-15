@@ -6,7 +6,7 @@ lang: de
 translationKey: "lisboa-duas-cidades-e-um-rio-em-quatro-dias"
 category: "Viagem"
 tags: ["Lisboa","Roteiro","Alfama","Belem","Tejo","Viagens"]
-cover: "/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-2.jpg"
+cover: "/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-3.jpg"
 coverAlt: "Lissabon: zwei Städte und ein Fluss in vier Tagen"
 featured: false
 author: "Redacao Rota Aberta"
@@ -24,41 +24,41 @@ Um diese Falle zu vermeiden und eine wirklich immersive Reiseroute zu gewährlei
 2. Beschränken Sie sich auf zwei große Zonen pro Tag, sodass an jeder Haltestelle mindestens zwei freie Stunden zur Verfügung stehen, um die lokale Umgebung aufzunehmen, ohne auf die Uhr zu schauen.
 3. Ersetzen Sie den unterirdischen Verkehr durch Wanderwege am Fluss, um die Flussbrise und den allmählichen Übergang zwischen dem alten Grundriss und moderner städtischer Intervention aufzunehmen.
 
-![Illustrative Karte der viertägigen Lissabon-Route](/media/2026/12/nano-1797286533005-01-2.webp "Vier-Tages-Streckenkarte")
+![Illustrative Karte der viertägigen Lissabon-Route](/media/2026/12/nano-1797286533005-01-3.webp "Vier-Tages-Streckenkarte")
 
 ## Tag 1 — Der Fluss und die Baixa
 
 Der erste Tag unseres langsamen Programms beginnt an der renovierten South and Southeast River Station, einem ikonischen Raum mit Marmorsäulen und einem karierten Boden, in dem der Tejo durch große Fenster einfließt. Hier können Reisende ruhig einen Kaffee genießen, während sie dem Fließen des Flusses zusehen, den Geist darauf vorbereiten, ohne Eile oder strikte Zeitpläne am Ufer entlang zu spazieren und die morgendliche Atmosphäre am Flussufer aufzusaugen.
 
-![South und Southeast River Stations](/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-2.jpg "South and Southeast River Station, in Terreiro do Paço.")
+![South und Southeast River Stations](/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-3.jpg "South and Southeast River Station, in Terreiro do Paço.")
 
 Direkt danach führt der Weg direkt zur monumentalen Praça do Comércio und zum historischen Cais das Colunas, wo sich die Stadt großzügig zum weiten Fluss durch zwei antike Säulen öffnet. Wenn man auf den Steinstufen am Wasser sitzt, kann man die Brise des Tejo spüren und sofort die entscheidende Bedeutung erkennen, die Schiffe und der Flusshandel für Lissabons Identität und jahrhundertealtes Alltagsleben hatten.
 
-![Augusta Street](/media/2026/12/.trashed-1799616987-IMG_20261211_113542959_HDR_AE-2.jpg "Rua Augusta, zwischen Terreiro do Paço und Rossio.")
+![Auguststraße](/media/2026/12/.trashed-1799616987-IMG_20261211_113542959_HDR_AE-3.jpg "Rua Augusta, zwischen Terreiro do Paço und Rossio.")
 
 Betritt man die Baixa Pombalina über die imposante Rua Augusta, gibt es vollkommen gerade, flache Straßen, die zu einem entspannten Spaziergang zum prächtigen Triumphbogen einladen, der den Platz krönt. Diese geometrische und regelmäßige Stadtplanung, die nach dem tragischen Erdbeben von 1755 sorgfältig konzipiert wurde, steht in faszinierendem Gegensatz zu dem mittelalterlichen Labyrinth, das in den folgenden Tagen in anderen Teilen der Stadt entdeckt werden sollte.
 
-![Ribeira das Naus Pier](/media/2026/12/.trashed-1799616989-IMG_20261211_102501078_HDR_AE-2.jpg "Ribeira das Naus Pier, mit der Burg im Hintergrund.")
+![Pier Ribeira das Naus](/media/2026/12/.trashed-1799616989-IMG_20261211_102501078_HDR_AE-3.jpg "Ribeira das Naus Pier, mit der Burg im Hintergrund.")
 
 Entlang der Flussroute zeigt das Doca da Marinha eine dynamische Landschaft, geprägt von traditionellen Booten, dem modernen Kreuzfahrtterminal und der Brücke, die den östlichen Horizont definiert. Dieser Ort zeigt, wie sich die Uferpromenade der Hauptstadt neu erfunden hat und neue Dynamiken angenommen hat, ohne ihre historische Verbindung zu den schiffbaren Gewässern zu verlieren, die die Metropole umgeben.
 
-![Graffiti am Dock](/media/2026/12/.trashed-1799617002-IMG_20261211_102545958_HDR_AE-2.jpg "Graffiti am Dock, auf dem Weg zum Jardim do Tabaco.")
+![Graffiti am Dock](/media/2026/12/.trashed-1799617002-IMG_20261211_102545958_HDR_AE-3.jpg "Graffiti am Dock, auf dem Weg zum Jardim do Tabaco.")
 
 Am Ende des Nachmittags führt die Strecke sanft in Richtung Cais do Sodré und des Santo Amaro Docks, das strategisch unter der imposanten 25 de Abril-Brücke liegt. Während die Sonne langsam über dem Fluss untergeht und das Wasser in goldene Farbtöne taucht, endet der Tag mit einer typischen Mahlzeit in einer örtlichen Taverne, bei der man einen köstlichen gegrillten Schwertfisch-Schwertfisch genießt.
 
-![Tobacco Garden Dock](/media/2026/12/.trashed-1799617009-IMG_20261211_102707307_HDR_AE-2.jpg "Anlegestelle Jardim do Tabaco mit dem Pantheon im Hintergrund.")
+![Tabakgarten-Dock](/media/2026/12/.trashed-1799617009-IMG_20261211_102707307_HDR_AE-3.jpg "Anlegestelle Jardim do Tabaco mit dem Pantheon im Hintergrund.")
 
 Um das Erlebnis des ersten Tages zu vertiefen, lohnt es sich, eine konkrete Konsequenz dieser städtischen Überquerung zu schildern: den physischen und sensorischen Übergang zwischen der strengen Geometrie von Baixa und dem maritimen Trubel von Cais do Sodré.
 
-![Handelsplatz](/media/2026/12/IMG_20260425_131658406_HDR_AE-2.jpg "Handelsplatz.")
+![Handelsplatz](/media/2026/12/IMG_20260425_131658406_HDR_AE-3.jpg "Handelsplatz.")
 
 Ein praktisches Beispiel für diese Dynamik sieht man direkt nach der Überquerung der Rua Augusta, wenn Besucher beschließen, die orthogonale Route aufzugeben und sich auf die Rua da Rosa oder Rua de São Paulo zu wagen, wo sie die sofortige Verwandlung der traditionellen Kurzwaren- und jahrhundertealten Hutgeschäfte in zeitgenössische gastronomische Märkte wie den berühmten Mercado da Ribeira erleben.
 
-![Column Dock](/media/2026/12/IMG_20260425_131947312_HDR_AE-2.jpg "Cais das Colunas.")
+![Säulendock](/media/2026/12/IMG_20260425_131947312_HDR_AE-3.jpg "Cais das Colunas.")
 
 Diese Transformation stellt keinen Bruch dar, sondern vielmehr eine natürliche Weiterentwicklung der Flussachse, in der die alten Kork- und Fischlagerhäuser in Zentren kulinarischer Innovation umgewandelt wurden, ohne jemals die physische Nähe zu den Verbindungen der Häuptlinge zu verlieren, die weiterhin die beiden Ufer der Mündung verbinden. Der Spaziergang entlang der Ribeira das Naus veranschaulicht diese Symbiose perfekt.
 
-![Möwen auf dem Steg](/media/2026/12/IMG_20260425_134208186_HDR_AE-2.jpg "Möwen auf dem Pier neben dem Tejo.")
+![Möwen auf dem Steg](/media/2026/12/IMG_20260425_134208186_HDR_AE-3.jpg "Möwen auf dem Pier neben dem Tejo.")
 
 Die alte Werft, in der die Karavellen der Discoveries gebaut wurden, ist heute zu einem riesigen städtischen Rasenplatz geworden, auf dem sich die Bewohner von Lissabon und Besucher denselben Ruheplatz teilen, wobei ihre Füße bei Flut fast das Wasser berühren. Diese Veränderung der städtischen Landnutzung hat sich direkt auf das Verhalten der Bürger ausgewirkt: die Wiedereroberung des Flussufers als echtes Wohnzimmer im Freien.
 
@@ -96,15 +96,15 @@ Am Ende dieses zweiten Tages überschlägt sich körperliche Erschöpfung in den
 
 Die Aussichtspunkte von Alfama entstanden aus den alten militärischen Befestigungen und mittelalterlichen Aussichtspunkten über dem Tejo. Mit der städtischen Entwicklung und dem Wiederaufbau nach dem Erdbeben wurden diese Verteidigungsbastions in öffentliche Räume privilegierter Kontemplation umgewandelt.
 
-![Schloss São Jorge](/media/2026/12/.trashed-1799698265-IMG_20261212_111526153_HDR_AE-2.jpg "Burg São Jorge, vom Alfama-Hügel aus gesehen.")
+![Schloss São Jorge](/media/2026/12/.trashed-1799698265-IMG_20261212_111526153_HDR_AE-3.jpg "Burg São Jorge, vom Alfama-Hügel aus gesehen.")
 
-![Grüner Musikpavillon mit Wandbild](/media/2026/12/.trashed-1799698265-IMG_20261212_111841188_HDR_AE-2.jpg "Grüner Musikpavillon mit Wandgemälde in Alfama.")
+![Grüner Musikpavillon mit Wandbild](/media/2026/12/.trashed-1799698265-IMG_20261212_111841188_HDR_AE-3.jpg "Grüner Musikpavillon mit Wandgemälde in Alfama.")
 
-![Alfama Street](/media/2026/12/.trashed-1799698265-IMG_20261212_114400666_HDR_AE-2.jpg "Alfama-Straße mit Fliesen.")
+![Alfama-Straße](/media/2026/12/.trashed-1799698265-IMG_20261212_114400666_HDR_AE-3.jpg "Alfama-Straße mit Fliesen.")
 
-![Wandgemälde von Argentina Santos](/media/2026/12/.trashed-1799698267-IMG_20261212_120353569_HDR_AE-2.jpg "Wandgemälde, das dem Fado-Sänger Argentina Santos gewidmet ist.")
+![Wandgemälde von Argentina Santos](/media/2026/12/.trashed-1799698267-IMG_20261212_120353569_HDR_AE-3.jpg "Wandgemälde, das dem Fado-Sänger Argentina Santos gewidmet ist.")
 
-![Kreuzfahrtschiff von Alfama aus gesehen](/media/2026/12/IMG_20261212_114905320_HDR_AE-2.jpg "Kreuzfahrtschiff von Alfama aus gesehen.")
+![Kreuzfahrtschiff von Alfama aus gesehen](/media/2026/12/IMG_20261212_114905320_HDR_AE-3.jpg "Kreuzfahrtschiff von Alfama aus gesehen.")
 
 ## Tag 3 — Belém
 
@@ -138,37 +138,37 @@ Ein praktisches Beispiel für diese Symbiose ist bei Einbruch der Dämmerung zu 
 
 Dieser langsame Abschluss der Reise zeigt, dass Belém sich nicht in der statischen Kontemplation über Denkmäler der Vergangenheit erschöpft, sondern vielmehr als lebendiges Labor fungiert, in dem das manuelinische Erbe täglich mit Lissabons architektonischer und kultureller Zeitgenössis im Dialog steht und beweist, dass der Fluss nach wie vor der große Meisterin der urbanen Identität der portugiesischen Hauptstadt ist.
 
-![Empire Square Garden](/media/2026/12/.trashed-1799864640-IMG_20261214_145232857_HDR_AE-2.jpg "Jardim da Praça do Império mit den Seepferdchen.")
+![Empire-Square-Garten](/media/2026/12/.trashed-1799864640-IMG_20261214_145232857_HDR_AE-3.jpg "Jardim da Praça do Império mit den Seepferdchen.")
 
-![Belém Dock](/media/2026/12/.trashed-1799864641-IMG_20261214_150407163_HDR_AE-2.jpg "Hafen von Belém.")
+![Hafen von Belém](/media/2026/12/.trashed-1799864641-IMG_20261214_150407163_HDR_AE-3.jpg "Hafen von Belém.")
 
-![Brücke vom 25. April](/media/2026/12/.trashed-1799864659-IMG_20261214_151008859_HDR_AE-2.jpg "Brücke 25 de Abril, Blick auf Belém.")
+![Brücke vom 25. April](/media/2026/12/.trashed-1799864659-IMG_20261214_151008859_HDR_AE-3.jpg "Brücke 25 de Abril, Blick auf Belém.")
 
-![Muster der Entdeckungen](/media/2026/12/IMG_20261214_150154752_HDR_AE-2.jpg "Denkmal der Entdeckungen.")
+![Muster der Entdeckungen](/media/2026/12/IMG_20261214_150154752_HDR_AE-3.jpg "Denkmal der Entdeckungen.")
 
 ## Tag 4 — Das neue Lissabon
 
 Der letzte Tag unserer Reiseroute führt uns direkt ins zeitgenössische Lissabon und zu den weiten Horizonten, die sich an der Mündung des großen Flusses öffnen. Wir begannen sehr früh im Parque das Nações, dem östlichen Gebiet, das das alte Industriegebiet der Expo 98 in ein Zentrum moderner Architektur, großer Grünflächen und entspannter Flusspromenaden verwandelt hat.
 
-![Vasco-da-Gama-Brücke](/media/2026/12/.trashed-1799801547-IMG_20261213_154522011_HDR_AE-2.jpg "Vasco-da-Gama-Brücke, vom Parque das Nações aus gesehen.")
+![Vasco-da-Gama-Brücke](/media/2026/12/.trashed-1799801547-IMG_20261213_154522011_HDR_AE-3.jpg "Vasco-da-Gama-Brücke, vom Parque das Nações aus gesehen.")
 
 Hier bieten die Pracht des Vasco-da-Gama-Turms und die Leichtigkeit der Seilbahn eine völlig andere Perspektive als das, was wir in den steilen Gassen von Alfama in den vergangenen Tagen fanden. Setzt man die Route durch dasselbe östliche Gebiet fort, erstreckt sich die imposante Vasco-da-Gama-Brücke über das Wasser des Tejo wie eine endlose Linie, die die Landschaft nach Nordosten zu verschließen scheint und die Ufer in beeindruckender Technik verbindet.
 
-![Parque das Nações](/media/2026/12/.trashed-1799801554-IMG_20261213_161319069_HDR_AE-2.jpg "Parque das Nações mit den Türmen und der gelben Kugel.")
+![Parque das Nações](/media/2026/12/.trashed-1799801554-IMG_20261213_161319069_HDR_AE-3.jpg "Parque das Nações mit den Türmen und der gelben Kugel.")
 
 Diese offene Umgebung steht im direkten Kontrast zum nächsten Besuch im Colombo Shopping Center, einem der größten Gewerbe- und Freizeiträume auf der Iberischen Halbinsel, wo künstliche Beleuchtung, internationale Geschäfte und Rolltreppen die urbanste und konsumorientierteste Seite der modernen Hauptstadt offenbaren.
 
-![Carcavelos Beach](/media/2026/12/IMG_20260505_125456778_HDR_AE-2.jpg "Carcavelos-Strand.")
+![Carcavelos-Strand](/media/2026/12/IMG_20260505_125456778_HDR_AE-3.jpg "Carcavelos-Strand.")
 
 Zum Abschluss des Nachmittags und des viertägigen Zyklus nahmen wir den üblichen Weg in Richtung Cascais-Linie und hielten an Carcavelos oder am Oeiras-Strand an, um denselben Atlantikwind zu spüren wie
 
 Navigatoren überquerten die Grenze im 16. Jahrhundert.
 
-![Colombo Einkaufszentrum](/media/2026/12/IMG_20260507_114302048_HDR_AE-2.jpg "Colombo-Einkaufszentrum.")
+![Colombo Einkaufszentrum](/media/2026/12/IMG_20260507_114302048_HDR_AE-3.jpg "Colombo-Einkaufszentrum.")
 
 Auf der Terrasse zu sitzen, mit dem Ozean vor uns und der untergehenden Sonne, lädt Sie ein, einen Moment absoluter Ruhe zu genießen und damit unsere Reise durch beide Seiten der portugiesischen Hauptstadt abzuschließen.
 
-![Parque das Nações Seilbahn](/media/2026/12/IMG_20260508_150859412_HDR_AE-2.jpg "Seilbahn Parque das Nações mit der Vasco-da-Gama-Brücke.")
+![Seilbahn-Nationenpark](/media/2026/12/IMG_20260508_150859412_HDR_AE-3.jpg "Seilbahn Parque das Nações mit der Vasco-da-Gama-Brücke.")
 
 Der vierte Tag enthüllt weiterhin Lissabons architektonische Modernität mit einem langen Besuch im Ozeanarium, wo die Meerestiefen im Herzen des Parque das Nações zum Leben erwachen. Diese kolossale Struktur bringt Besucher den globalen Ozeanökosystemen näher durch gigantische Tanks, die das Umweltbewusstsein und den Schutz der Meere fördern.
 

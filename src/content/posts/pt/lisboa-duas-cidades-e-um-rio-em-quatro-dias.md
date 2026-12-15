@@ -6,7 +6,7 @@ lang: pt
 translationKey: "lisboa-duas-cidades-e-um-rio-em-quatro-dias"
 category: "Viagem"
 tags: ["Lisboa","Roteiro","Alfama","Belem","Tejo","Viagens"]
-cover: "/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-2.jpg"
+cover: "/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-3.jpg"
 coverAlt: "Lisboa: duas cidades e um rio em quatro dias"
 featured: false
 author: "Redacao Rota Aberta"
@@ -20,41 +20,41 @@ Para evitar esta armadilha e garantir um roteiro verdadeiramente imersivo, siga 
 2. Limite a duas grandes zonas por dia, permitindo pelo menos duas horas livres em cada paragem para absorver o ambiente local sem olhar para o relógio.
 3. Substitua os transportes subterrâneos por percursos ribeirinhos a pé, absorvendo a brisa do rio e a transição gradual entre a traça antiga e a intervenção urbana moderna.
 
-![Mapa ilustrativo do percurso de quatro dias por Lisboa](/media/2026/12/nano-1797286533005-01-2.webp "Mapa do percurso em quatro dias")
+![Mapa ilustrativo do percurso de quatro dias por Lisboa](/media/2026/12/nano-1797286533005-01-3.webp "Mapa do percurso em quatro dias")
 
 ## Dia 1 — O rio e a Baixa
 
 O primeiro dia do nosso roteiro em passo lento começa na renovada Estação Fluvial de Sul e Sueste, um espaço emblemático de pilares de mármore e chão de xadrez onde o Tejo entra pelas janelas grandes. Aqui, os viajantes podem saborear um café calmamente enquanto observam o movimento fluvial, preparando o espírito para caminhar junto à margem sem pressas nem horários rígidos e absorvendo a atmosfera ribeirinha matinal.
 
-![Estação Fluvial Sul e Sueste](/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-2.jpg "Estação Fluvial Sul e Sueste, no Terreiro do Paço.")
+![Estação Fluvial Sul e Sueste](/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-3.jpg "Estação Fluvial Sul e Sueste, no Terreiro do Paço.")
 
 Logo em seguida, a caminhada conduz diretamente à monumental Praça do Comércio e ao histórico Cais das Colunas, onde a cidade se abre generosamente para o vasto rio através de dois pilares ancestrais. Sentar nos degraus de pedra à beira-água permite sentir a brisa do Tejo e compreender imediatamente a importância vital que as embarcações e o comércio fluvial sempre tiveram na identidade e no quotidiano secular de Lisboa.
 
-![Rua Augusta](/media/2026/12/.trashed-1799616987-IMG_20261211_113542959_HDR_AE-2.jpg "Rua Augusta, entre o Terreiro do Paço e o Rossio.")
+![Rua Augusta](/media/2026/12/.trashed-1799616987-IMG_20261211_113542959_HDR_AE-3.jpg "Rua Augusta, entre o Terreiro do Paço e o Rossio.")
 
 Entrando na Baixa Pombalina pela imponente Rua Augusta, encontram-se ruas perfeitamente direitas e planas que convidam a um passeio relaxado até ao magnífico Arco triunfal que coroa a praça. Este planeamento urbanístico geométrico e regular, concebido rigorosamente após o trágico terramoto de 1755, contrasta de forma fascinante com o labirinto medieval que se descobrirá noutras zonas da cidade nos dias seguintes.
 
-![Cais da Ribeira das Naus](/media/2026/12/.trashed-1799616989-IMG_20261211_102501078_HDR_AE-2.jpg "Cais da Ribeira das Naus, com o Castelo ao fundo.")
+![Cais da Ribeira das Naus](/media/2026/12/.trashed-1799616989-IMG_20261211_102501078_HDR_AE-3.jpg "Cais da Ribeira das Naus, com o Castelo ao fundo.")
 
 Continuando o trajeto pela frente ribeirinho, a Doca da Marinha revela uma paisagem dinâmica marcada por barcos tradicionais, o moderno terminal de cruzeiros e a ponte que define o horizonte oriental. Este local demonstra exemplarmente como a fachada marítima da capital se reinventou, acolhendo novas dinâmicas sem perder o vínculo histórico com as águas navegáveis que banham a metrópole.
 
-![Graffiti na doca](/media/2026/12/.trashed-1799617002-IMG_20261211_102545958_HDR_AE-2.jpg "Graffiti na doca, a caminho do Jardim do Tabaco.")
+![Graffiti na doca](/media/2026/12/.trashed-1799617002-IMG_20261211_102545958_HDR_AE-3.jpg "Graffiti na doca, a caminho do Jardim do Tabaco.")
 
 Ao fim da tarde, o percurso avança suavemente em direção ao Cais do Sodré e à Doca de Santo Amaro, situada estrategicamente debaixo da imponente Ponte 25 de Abril. Enquanto o sol desce lentamente sobre o rio, colorindo a água com tons dourados, o dia encerra-se com uma refeição típica numa tasca local, saboreando uma saborosa espadinha de peixe-espada grelhado.
 
-![Doca do Jardim do Tabaco](/media/2026/12/.trashed-1799617009-IMG_20261211_102707307_HDR_AE-2.jpg "Doca do Jardim do Tabaco, com o Panteão ao fundo.")
+![Doca do Jardim do Tabaco](/media/2026/12/.trashed-1799617009-IMG_20261211_102707307_HDR_AE-3.jpg "Doca do Jardim do Tabaco, com o Panteão ao fundo.")
 
 Para aprofundar a experiência do primeiro dia, vale a pena detalhar uma consequência concreta desta travessia urbana: a transição física e sensorial entre a geometria rigorosa da Baixa e a agitação marítima do Cais do Sodré.
 
-![Praça do Comércio](/media/2026/12/IMG_20260425_131658406_HDR_AE-2.jpg "Praça do Comércio.")
+![Praça do Comércio](/media/2026/12/IMG_20260425_131658406_HDR_AE-3.jpg "Praça do Comércio.")
 
 Um exemplo prático desta dinâmica observa-se logo após cruzar a Rua Augusta, quando o visitante decide abandonar o traçado ortogonal e embrenhar-se na Rua da Rosa ou na Rua de São Paulo, testemunhando a transformação imediata do comércio tradicional de retrosarias e chapelarias seculares em mercados gastronómicos contemporâneos, como o célebre Mercado da Ribeira.
 
-![Cais das Colunas](/media/2026/12/IMG_20260425_131947312_HDR_AE-2.jpg "Cais das Colunas.")
+![Cais das Colunas](/media/2026/12/IMG_20260425_131947312_HDR_AE-3.jpg "Cais das Colunas.")
 
 Esta mutação não representa uma rutura, mas sim uma evolução natural do eixo ribeirinho, onde os antigos armazéns de cortiça e peixe foram reconvertidos em polos de inovação culinária sem nunca perderem a proximidade física com as amarras dos caciques que continuam a unir as duas margens do estuário. A caminhada ao longo da Ribeira das Naus ilustra na perfeição esta simbiose.
 
-![Gaivotas no cais](/media/2026/12/IMG_20260425_134208186_HDR_AE-2.jpg "Gaivotas no cais, junto ao Tejo.")
+![Gaivotas no cais](/media/2026/12/IMG_20260425_134208186_HDR_AE-3.jpg "Gaivotas no cais, junto ao Tejo.")
 
 O antigo estaleiro naval onde se construírem as caravelas dos descobrimentos transformou-se hoje num vasto relvado urbano onde lisboetas e visitantes partilham o mesmo espaço de descanso, com os pés quase a tocar na água da maré alta. Esta alteração no uso do solo urbano gerou uma consequência direta no comportamento dos cidadãos: a recuperação da frente ribeirina como uma verdadeira sala de estar ao ar livre.
 
@@ -82,15 +82,15 @@ No final deste segundo dia, o cansaço físico nas pernas traduz-se numa inegáv
 **Sabia que? A história dos miradouros**
 Os miradouros de Alfama nasceram das antigas fortificações militares e zonas de vigia medievais sobre o Tejo. Com a evolução urbana e a reconstrução após o terramoto, estes baluartes defensivos transformaram-se em espaços públicos de contemplação privilegiada.
 
-![Castelo de São Jorge](/media/2026/12/.trashed-1799698265-IMG_20261212_111526153_HDR_AE-2.jpg "Castelo de São Jorge, visto da colina de Alfama.")
+![Castelo de São Jorge](/media/2026/12/.trashed-1799698265-IMG_20261212_111526153_HDR_AE-3.jpg "Castelo de São Jorge, visto da colina de Alfama.")
 
-![Coreto verde com mural](/media/2026/12/.trashed-1799698265-IMG_20261212_111841188_HDR_AE-2.jpg "Coreto verde com mural, em Alfama.")
+![Coreto verde com mural](/media/2026/12/.trashed-1799698265-IMG_20261212_111841188_HDR_AE-3.jpg "Coreto verde com mural, em Alfama.")
 
-![Rua de Alfama](/media/2026/12/.trashed-1799698265-IMG_20261212_114400666_HDR_AE-2.jpg "Rua de Alfama com azulejos.")
+![Rua de Alfama](/media/2026/12/.trashed-1799698265-IMG_20261212_114400666_HDR_AE-3.jpg "Rua de Alfama com azulejos.")
 
-![Mural de Argentina Santos](/media/2026/12/.trashed-1799698267-IMG_20261212_120353569_HDR_AE-2.jpg "Mural dedicado à fadista Argentina Santos.")
+![Mural de Argentina Santos](/media/2026/12/.trashed-1799698267-IMG_20261212_120353569_HDR_AE-3.jpg "Mural dedicado à fadista Argentina Santos.")
 
-![Navio de cruzeiro visto de Alfama](/media/2026/12/IMG_20261212_114905320_HDR_AE-2.jpg "Navio de cruzeiro visto de Alfama.")
+![Navio de cruzeiro visto de Alfama](/media/2026/12/IMG_20261212_114905320_HDR_AE-3.jpg "Navio de cruzeiro visto de Alfama.")
 
 ## Dia 3 — Belém
 
@@ -107,35 +107,35 @@ A consequência concreta desta imersão museológica é uma compreensão muito m
 Neste ponto exato, o contraste e a união entre a Lisboa antiga e a nova tornam-se palpáveis: de um lado, a silhueta secular e pesada do Mosteiro dos Jerónimos e da Torre de Belém; do outro, a linha sinuosa, moderna e futurista do edifício projetado pelo atelier Amanda Levete, revestido com mais de quinze mil azulejos tridimensionais que refletem a claridade cambiante do estuário. Um exemplo prático desta simbiose observa-se ao cair da tarde, quando dezenas de locais e turistas se sentam na cobertura inclinada do MAAT para assistir ao pôr do sol sobre a Ponte 25 de Abril, com o Tejo a estender-se largo e espelhado em direção ao Atlântico.
 Este encerramento de jornada em passo lento demonstra que Belém não se esgota na contemplação estática de monumentos do passado, mas antes funciona como um laboratório vivo onde a herança manuelina dialoga diariamente com a contemporaneidade arquitetónica e cultural de Lisboa, provando que o rio continua a ser o grande maestro da identidade urbana da capital portuguesa.
 
-![Jardim da Praça do Império](/media/2026/12/.trashed-1799864640-IMG_20261214_145232857_HDR_AE-2.jpg "Jardim da Praça do Império, com os cavalos marinhos.")
+![Jardim da Praça do Império](/media/2026/12/.trashed-1799864640-IMG_20261214_145232857_HDR_AE-3.jpg "Jardim da Praça do Império, com os cavalos marinhos.")
 
-![Doca de Belém](/media/2026/12/.trashed-1799864641-IMG_20261214_150407163_HDR_AE-2.jpg "Doca de Belém.")
+![Doca de Belém](/media/2026/12/.trashed-1799864641-IMG_20261214_150407163_HDR_AE-3.jpg "Doca de Belém.")
 
-![Ponte 25 de Abril](/media/2026/12/.trashed-1799864659-IMG_20261214_151008859_HDR_AE-2.jpg "Ponte 25 de Abril, vista de Belém.")
+![Ponte 25 de Abril](/media/2026/12/.trashed-1799864659-IMG_20261214_151008859_HDR_AE-3.jpg "Ponte 25 de Abril, vista de Belém.")
 
-![Padrão dos Descobrimentos](/media/2026/12/IMG_20261214_150154752_HDR_AE-2.jpg "Padrão dos Descobrimentos.")
+![Padrão dos Descobrimentos](/media/2026/12/IMG_20261214_150154752_HDR_AE-3.jpg "Padrão dos Descobrimentos.")
 
 ## Dia 4 — A Lisboa nova
 
 O último dia do nosso roteiro leva-nos diretamente à Lisboa contemporânea e aos horizontes mais amplos que se abrem junto à foz do grande rio. Começamos bem cedo no Parque das Nações, a zona nascente que transformou a antiga área industrial da Expo 98 num polo de arquitetura moderna, grandes espaços verdes e passeios ribeirinhos desafogados.
 
-![Ponte Vasco da Gama](/media/2026/12/.trashed-1799801547-IMG_20261213_154522011_HDR_AE-2.jpg "Ponte Vasco da Gama, vista do Parque das Nações.")
+![Ponte Vasco da Gama](/media/2026/12/.trashed-1799801547-IMG_20261213_154522011_HDR_AE-3.jpg "Ponte Vasco da Gama, vista do Parque das Nações.")
 
 Aqui, a imponência da Torre Vasco da Gama e a leveza do teleférico oferecem uma perspetiva completamente diferente daquela que encontrámos nas ruelas íngremes de Alfama nos dias anteriores. Continuando o percurso pela mesma zona oriental, a imponente Ponte Vasco da Gama estende-se sobre as águas do Tejo como uma linha infinita que parece fechar a paisagem a nordeste, unindo as margens numa engenharia impressionante.
 
-![Parque das Nações](/media/2026/12/.trashed-1799801554-IMG_20261213_161319069_HDR_AE-2.jpg "Parque das Nações, com as torres e a esfera amarela.")
+![Parque das Nações](/media/2026/12/.trashed-1799801554-IMG_20261213_161319069_HDR_AE-3.jpg "Parque das Nações, com as torres e a esfera amarela.")
 
 Este cenário aberto contrasta de imediato com a visita seguinte ao Centro Comercial Colombo, um dos maiores espaços de comércio e lazer da península ibérica, onde a luz artificial, as lojas internacionais e as escadas rolantes mostram a faceta mais urbana e consumista da capital moderna.
 
-![Praia de Carcavelos](/media/2026/12/IMG_20260505_125456778_HDR_AE-2.jpg "Praia de Carcavelos.")
+![Praia de Carcavelos](/media/2026/12/IMG_20260505_125456778_HDR_AE-3.jpg "Praia de Carcavelos.")
 
 Para fechar a tarde e o ciclo de quatro dias, apanhamos o rumo habitual em direção à linha de Cascais, parando na praia de Carcavelos ou de Oeiras para sentir o vento do mesmo Atlântico que os navegadores cruzavam no século XVI.
 
-![Centro Comercial Colombo](/media/2026/12/IMG_20260507_114302048_HDR_AE-2.jpg "Centro Comercial Colombo.")
+![Centro Comercial Colombo](/media/2026/12/IMG_20260507_114302048_HDR_AE-3.jpg "Centro Comercial Colombo.")
 
 Sentar-se na esplanada com o oceano à frente e o sol a baixar convida a saborear um momento de pausa absoluta, concluindo assim a nossa viagem pelas duas faces da capital portuguesa.
 
-![Teleférico do Parque das Nações](/media/2026/12/IMG_20260508_150859412_HDR_AE-2.jpg "Teleférico do Parque das Nações, com a Ponte Vasco da Gama.")
+![Teleférico do Parque das Nações](/media/2026/12/IMG_20260508_150859412_HDR_AE-3.jpg "Teleférico do Parque das Nações, com a Ponte Vasco da Gama.")
 
 O quarto dia continua a desvendar a modernidade arquitetónica lisboeta com uma visita demorada ao Oceanário, onde as profundezas marinhas ganham vida no coração do Parque das Nações. Esta estrutura colossal aproxima os visitantes de ecossistemas oceânicos globais através de tanques gigantescos que promovem a consciencia ambiental e a preservação dos mares.
 

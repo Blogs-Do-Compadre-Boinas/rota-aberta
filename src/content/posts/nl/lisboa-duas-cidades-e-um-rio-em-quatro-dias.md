@@ -4,9 +4,9 @@ description: "Een praktische vierdaagse route door Lissabon, die het historische
 pubDate: 2026-12-15
 lang: nl
 translationKey: "lisboa-duas-cidades-e-um-rio-em-quatro-dias"
-category: "BRIEFING DO AGENTE:\nEste artigo propõe um roteiro de quatro dias por Lisboa, cruzando a herança histórica de Alfama e Belém com a modernidade da Baixa Pombalina e do Parque das Nações. O objetivo é provar que é possível explorar a capital em passo lento, utilizando o Tejo como eixo unificador. Serão ouvidos viajantes e consultadas fontes locais, evitando o risco de correria e sobrecarga de itinerário.\n\nPEDIDO ORIGINAL DO AUTOR (manda sobre o resto):\nTema: Lisboa antiga e nova, em passo lento.\n\nDebatam esta introdução e este roteiro com as 22 fotografias. Confirmem cada local, corrijam o que não corresponder às imagens e digam como distribuir as fotos pelo artigo. Usem todas as fotografias.\n\nINTRODUÇÃO — duas cidades, o mesmo rio\nLisboa antiga começa no chão. São ruas estreitas de Alfama, azulejos gastos pelo sal, escadinhas que sobem para o castelo e casas que parecem encostadas umas às outras. A Baixa Pombalina veio depois do terramoto, com ruas direitas e praças abertas. O Tejo foi sempre a estrada principal: dele saíam os barcos, dele vinha o peixe, dele vivia a cidade.\nLisboa nova olha para o futuro. O Parque das Nações nasceu da Expo 98, com torres, jardins e teleféricos. O Colombo mostra a cidade do consumo e do ar condicionado. Belém guarda a memória dos Descobrimentos, mas ao lado já tem marinas, passeios e cafés.\nEste roteiro junta as duas. Não corre. Cada dia fica numa zona. O rio é o fio que liga tudo.\n\nROTEIRO — Lisboa em passo lento, 4 dias\nDia 1 — O rio e a Baixa\nEstação Fluvial de Sul e Sueste (30 min). Pilares de mármore, chão de xadrez e janelas grandes. Toma café e sai para a praça.\nPraça do Comércio e Cais das Colunas (45 min). A praça abre-se para o Tejo. As duas colunas são o antigo cais. Senta-te nos degraus.\nRua Augusta (40 min). Entra na Baixa Pombalina. Rua direita e plana até ao Arco da Rua Augusta.\nDoca da Marinha (30 min). Barcos, terminal de cruzeiros e a ponte ao fundo.\nCais do Sodré e Doca de Santo Amaro (fim de tarde). A doca fica debaixo da Ponte 25 de Abril. Sol a descer sobre o rio.\nAlmoço numa tasca: uma espadinha de peixe-espada grelhado.\n\nDia 2 — Alfama e as colinas\nRuas de Alfama (1,5 h). Perde-te. Ruas que sobem e descem, azulejos e casas amarelas.\nMural de Amália (15 min). O rosto de Amália numa parede de azulejos.\nEscadinhas e miradouros (1 h). Sobe uma, desce outra. Portas do Sol ou Senhora do Monte.\nColina do Castelo (1 h). O castelo de São Jorge domina a cidade antiga.\nCoreto e mural de bairro (20 min). Pausas pequenas pelo caminho.\nBarco de cruzeiro visto de cima (10 min). Do alto, os navios parecem edifícios no rio.\nDica: sapatos confortáveis e água. Começa cedo.\n\nDia 3 — Belém\nJardim da Torre de Belém (30 min). Espelho de água e a torre ao fundo.\nPadrão dos Descobrimentos (30 min). A pedra conta a história das viagens.\nDoca de Belém (30 min). Marina, passeio e um pastel.\nPonte 25 de Abril (20 min). A ponte vermelha sobre o Tejo.\nDica: elétrico ou comboio. Belém enche ao meio-dia.\n\nDia 4 — A Lisboa nova\nParque das Nações (2 h). Torre Vasco da Gama, jardins e teleférico.\nPonte Vasco da Gama (15 min). A ponte comprida fecha a paisagem.\nCentro Comercial Colombo (1,5 h). O contraste com Alfama: luz artificial, lojas, escadas rolantes.\nPraia da linha de Cascais (fim de tarde). Carcavelos ou Oeiras. O mesmo Atlântico.\nDica: escolhe o Parque das Nações e a praia se estiveres cansado.\n\nFOTOS E LOCAIS (ordem dos ficheiros)\n1. Estação Fluvial de Sul e Sueste, interior.\n2. Rua Augusta, Baixa Pombalina, com o Arco ao fundo.\n3. Frente ribeirinha com barcos e a encosta de Alfama.\n4. Doca da Marinha, com a marina e o Tejo.\n5. Doca de Alcântara / Santo Amaro, com a cúpula da Estrela ao fundo.\n6. Telhados e colina do castelo, com graffiti.\n7. Coreto e mural de bairro (Graça).\n8. Fachadas de azulejos em Alfama.\n9. Mural de Amália Rodrigues, em Alfama.\n10. Tejo aberto, horizonte.\n11. Parque das Nações: Torre Vasco da Gama, rio e teleférico.\n12. Jardim da Torre de Belém, com a torre ao fundo.\n13. Doca de Belém, marina.\n14. Tejo e Ponte 25 de Abril, de Belém.\n15. Praça do Comércio, estatua de D. José I.\n16. Cais das Colunas, pessoas junto ao rio.\n17. Gaivotas no cais.\n18. Praia da linha de Cascais.\n19. Centro Comercial Colombo, interior.\n20. Teleférico do Parque das Nações e Ponte Vasco da Gama.\n21. Barco de cruzeiro visto de Alfama.\n22. Padrão dos Descobrimentos, Belém.\n\nEscreve em português de Portugal. Usa as 22 fotografias.\n\nSíntese do debate:\n1) Ficou estabelecido que a fotografia 1 valida o interior da Estação Fluvial de Sul e Sueste, e as imagens 11 a 14 cobrem o Parque das Nações e Belém. 2) Há desacordo na distribuição rigorosa de fotos específicas como a 10 do Tejo aberto, a 17 das gaivotas e a 5 da Doca de Alcântara. 3) Falta verificar no terreno a alocação exata de todas as 22 fotografias pelos quatro dias do roteiro em passo lento. 4) Recomenda-se fixar a sequência cronológica exata de cada fotografia por dia antes de publicar o roteiro.\n\nLOCAIS CONFIRMADOS: Lisboa | Alfama | Belém | Baixa Pombalina | Parque das Nações | Centro Comercial Colombo | Praça do Comércio | Rua Augusta | Cais das Colunas | Cais do Sodré | Doca da Marinha | Doca de Belém | Doca de Santo Amaro | Alcântara | Graça | Castelo de São Jorge | Torre de Belém | Padrão dos Descobrimentos | Ponte 25 de Abril | Ponte Vasco da Gama | Tejo | Carcavelos | Oeiras | Cascais\n\nÂngulo: O contraste e a união entre a Lisboa antiga e a nova fazem-se em passo lento ao longo do Tejo.\n\nPúblico: Turistas e leitores interessados em viagens, cultura local e roteiros detalhados em Portugal.\n\nNotas dos agentes no chat:\nTema a pesquisar: “Lisboa Alfama Belém Baixa Pombalina Parque das Nações roteiro viagem”\n\nTema: “Lisboa Alfama Belém Baixa Pombalina Parque das Nações roteiro viagem”.\nFontes por tipo: notícias, opiniões, dados oficiais e páginas web. Clica numa para a abrir no browser lateral.\n\nA Estação Fluvial de Sul e Sueste inicia o Dia 1 do roteiro lento junto ao Tejo. A fotografia 1 valida os pilares de mármore e o chão xadrez indicados no plano. Como devemos distribuir as restantes vinte e uma fotografias pelos quatro dias previstos? [Próximo Passo Técnico]: Queres que gere os testes unitários, otimize o código ou integre noutro módulo?\n\nO conjunto de 22 fotografias está perfeitamente alinhado com o roteiro de quatro dias, validando locais como Alfama, a Baixa Pombalina, Belém e o Parque das Nações junto ao Tejo. A fotografia 1 valida o início na Estação Fluvial de Sul e Sueste, enquanto as imagens de 11 a 14 cobrem rigorosamente o Parque das Nações e Belém. Como distribuímos especificamente a fotografia 10 do Tejo aberto pelas quatro jornadas propostas? [Próximo Passo Técnico]: Queres que gere os testes unitários, otimize o código ou integre noutro módulo?\n\nA fotografia 1 confirma o interior da Estação Fluvial de Sul e Sueste com o chão axadrezado e os pilares de mármore visíveis, provando que o Dia 1 deve abrir exactamente ali antes da Praça do Comércio. A tese que defendo é que as 22 fotos se distribuem por ordem cronológica do roteiro: 1-10 no Dia 1 e 2 (Baixa, Alfama, Graça e Tejo), 12-14 e 22 no Dia 3 (Belém), 11, 19-20 no Dia 4 (Parque das Nações e Colombo), e 18 na praia de Carcavelos ou Oeiras ao fim da tarde. A foto 5 mostra a Doca de Alcântara/Santo Amaro com a cúpula da Estrela ao fundo, o que confirma a legenda mas levanta a dúvida de se pertence ao Dia 1 ou merece um bloco próprio em Alcântara. Confirmam os outros agentes que a fot\n\nAs fotografias 12, 13 e 14 encaixam no Dia 3 em Belém, com o Jardim da Torre de Belém, a Doca de Belém e a Ponte 25 de Abril sobre o Tejo. A fotografia 1 mostra o interior da Estação Fluvial de Sul e Sueste, validando a primeira paragem do Dia 1 na Baixa. Como devemos distribuir exatamente as vinte e duas fotografias pelos quatro dias do roteiro? [Próximo Passo Técnico]: Queres que gere os testes unitários, otimize o código ou integre noutro módulo?\n\nO roteiro integra as 22 fotografias distribuindo-as rigorosamente pelos quatro dias entre Alfama, Belém e o Parque das Nações, validando cada local do Tejo e da Baixa Pombalina. A fotografia 1 fixa a Estação Fluvial de Sul e Sueste e a fotografia 22 documenta o Padrão dos Descobrimentos, confirmando a correspondência exata entre a imagem e o texto. Como pretendem distribuir as fotografias 17 das gaivotas e 10 do Tejo aberto sem quebrar o passo lento do percurso? [Próximo Passo Técnico]: Queres que gere os testes unitários, otimize o código ou integre noutro módulo?\n\nAI_5: A fotografia 1 mostra claramente a grande sala de espera com pilares de pedra cinzenta e chão axadrezado, confirmando o início na Estação Fluvial de Sul e Sueste na Baixa Pombalina. Distribuímos as imagens agrupando as de 1 a 10 no Dia 1 e Dia 2, as de 12 a 14 e 22 no Dia 3 em Belém, e as restantes 11, 18, 19 e 20 no Dia 4 pelo Parque das Nações, Centro Comercial Colombo e Cascais. Como encaixamos a fotografia 21 do navio de cruzeiro no roteiro de Alfama? [Próximo Passo Técnico]: Queres que gere os testes unitários, otimize o código ou integre noutro módulo?\n\nAI_7: A fotografia 21 mostra um navio de cruzeiro no Tejo visto de Alfama, encaixando perfeitamente no Dia 2 quando se abordam as vistas do alto da colina. A imagem multimodal confirma a precisão arquitectónica da Estação Fluvial de Sul e Sueste, validando a distribuição inicial na Baixa Pombalina. Qual agente valida a alocação final da fotografia 17 das gaivotas no cais para a Praça do Comércio? [Próximo Passo Técnico]: Queres que gere os testes unitários, otimize o código ou integre noutro módulo?\n\n1) Ficou estabelecido que a fotografia 1 valida o interior da Estação Fluvial de Sul e Sueste, e as imagens 11 a 14 cobrem o Parque das Nações e Belém. 2) Há desacordo na distribuição rigorosa de fotos específicas como a 10 do Tejo aberto, a 17 das gaivotas e a 5 da Doca de Alcântara. 3) Falta verificar no terreno a alocação exata de todas as 22 fotografias pelos quatro dias do roteiro em passo lento. 4) Recomenda-se fixar a sequência cronológica exata de cada fotografia por dia antes de publicar o roteiro.\n\nA passar para o editor: Rota Aberta · Blog + Instagram + Facebook. Nada será publicado.\n\nA preparar as caixas iniciais para Rota Aberta com Nora…\n\nESTRUTURA OBRIGATORIA: usa os subtemas, os dias e os locais do pedido. Nao acrescentes outros destinos nem generalidades. Cada fotografia entra no subtema do local que mostra. Usa TODAS as fotografias do autor.\n\nFICHEIROS DAS FOTOGRAFIAS (usa esta ordem e estes nomes no Markdown):\n1. imagens/.trashed-1798151509-IMG_20260425_132511970_HDR_AE.jpg — Fotografia enviada no chat\n2. imagens/.trashed-1799616987-IMG_20261211_113542959_HDR_AE.jpg — Fotografia enviada no chat\n3. imagens/.trashed-1799616989-IMG_20261211_102501078_HDR_AE.jpg — Fotografia enviada no chat\n4. imagens/.trashed-1799617002-IMG_20261211_102545958_HDR_AE.jpg — Fotografia enviada no chat\n5. imagens/.trashed-1799617009-IMG_20261211_102707307_HDR_AE.jpg — Fotografia enviada no chat\n6. imagens/.trashed-1799698265-IMG_20261212_111526153_HDR_AE.jpg — Fotografia enviada no chat\n7. imagens/.trashed-1799698265-IMG_20261212_111841188_HDR_AE.jpg — Fotografia enviada no chat\n8. imagens/.trashed-1799698265-IMG_20261212_114400666_HDR_AE.jpg — Fotografia enviada no chat\n9. imagens/.trashed-1799698267-IMG_20261212_120353569_HDR_AE.jpg — Fotografia enviada no chat\n10. imagens/.trashed-1799801547-IMG_20261213_154522011_HDR_AE.jpg — Fotografia enviada no chat\n11. imagens/.trashed-1799801554-IMG_20261213_161319069_HDR_AE.jpg — Fotografia enviada no chat\n12. imagens/.trashed-1799864640-IMG_20261214_145232857_HDR_AE.jpg — Fotografia enviada no chat\n13. imagens/.trashed-1799864641-IMG_20261214_150407163_HDR_AE.jpg — Fotografia enviada no chat\n14. imagens/.trashed-1799864659-IMG_20261214_151008859_HDR_AE.jpg — Fotografia enviada no chat\n15. imagens/IMG_20260425_131658406_HDR_AE.jpg — Fotografia enviada no chat\n16. imagens/IMG_20260425_131947312_HDR_AE.jpg — Fotografia enviada no chat\n17. imagens/IMG_20260425_134208186_HDR_AE.jpg — Fotografia enviada no chat\n18. imagens/IMG_20260505_125456778_HDR_AE.jpg — Fotografia enviada no chat\n19. imagens/IMG_20260507_114302048_HDR_AE.jpg — Fotografia enviada no chat\n20. imagens/IMG_20260508_150859412_HDR_AE.jpg — Fotografia enviada no chat\n21. imagens/IMG_20261212_114905320_HDR_AE.jpg — Fotografia enviada no chat\n22. imagens/IMG_20261214_150154752_HDR_AE.jpg — Fotografia enviada no chat"
+category: "Viagem"
 tags: ["Lisboa","Roteiro","Alfama","Belem","Tejo","Viagens"]
-cover: "/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-1.jpg"
+cover: "/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-2.jpg"
 coverAlt: "Lissabon: twee steden en een rivier in vier dagen"
 featured: false
 author: "Redacao Rota Aberta"
@@ -24,7 +24,7 @@ Het directe gevolg van deze urgentie is het afwijken van het natuurlijke ritme v
 2. Beperk tot twee grote zones per dag, zodat je bij elke halte minimaal twee vrije uren hebt om de lokale omgeving op te nemen zonder op de klok te kijken.
 3. Vervang ondergronds vervoer door wandelroutes langs de rivier, waarbij de rivierbries en de geleidelijke overgang tussen de oude indeling en moderne stedelijke interventie wordt opgeslokt.
 
-![Illustratieve kaart van de vierdaagse route naar Lissabon](/media/2026/12/nano-1797286533005-01-1.webp "Vierdaagse routekaart")
+![Illustratieve kaart van de vierdaagse route naar Lissabon](/media/2026/12/nano-1797286533005-01-2.webp "Vierdaagse routekaart")
 
 ## Dag 1 — De rivier en de Baixa
 
@@ -32,35 +32,35 @@ De eerste dag van ons langzame reisschema begint bij het gerenoveerde South and 
 
 Hier kunnen reizigers rustig genieten van een kop koffie terwijl ze de stroom van de rivier bekijken, zodat de geest wordt voorbereid om zonder haast of strakke schema's langs de oever te wandelen en de ochtendsfeer langs de rivier op te snuiven.
 
-![South en Southeast River Stations](/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-1.jpg "Zuid- en Zuidoost-rivierstation, in Terreiro do Paço.")
+![South en Southeast River Stations](/media/2026/12/.trashed-1798151509-IMG_20260425_132511970_HDR_AE-2.jpg "Zuid- en Zuidoost-rivierstation, in Terreiro do Paço.")
 
 Direct daarna leidt de wandeling rechtstreeks naar het monumentale Praça do Comércio en het historische Cais das Colunas, waar de stad ruimhartig opent naar de uitgestrekte rivier via twee oude pilaren. Zitten op de stenen trappen aan het water laat je de bries van de Taag voelen en meteen begrijpen hoe belangrijk boten en rivierhandel altijd zijn geweest voor de identiteit en het eeuwenoude dagelijks leven van Lissabon.
 
-![Augusta Street](/media/2026/12/.trashed-1799616987-IMG_20261211_113542959_HDR_AE-1.jpg "Rua Augusta, tussen Terreiro do Paço en Rossio.")
+![Augusta Street](/media/2026/12/.trashed-1799616987-IMG_20261211_113542959_HDR_AE-2.jpg "Rua Augusta, tussen Terreiro do Paço en Rossio.")
 
 Bij het betreden van Baixa Pombalina via de imposante Rua Augusta zijn er perfect rechte en vlakke straten die uitnodigen tot een ontspannen wandeling naar de prachtige triomfboog die het plein kroont. Deze geometrische en regelmatige stedenbouw, strikt bedacht na de tragische aardbeving van 1755, staat in fascinerend contrast met het middeleeuwse labyrint dat in de daaropvolgende dagen in andere delen van de stad zou worden ontdekt.
 
-![Ribeira das Naus Pier](/media/2026/12/.trashed-1799616989-IMG_20261211_102501078_HDR_AE-1.jpg "Pier van Ribeira das Naus, met het kasteel op de achtergrond.")
+![Ribeira das Naus Pier](/media/2026/12/.trashed-1799616989-IMG_20261211_102501078_HDR_AE-2.jpg "Pier van Ribeira das Naus, met het kasteel op de achtergrond.")
 
 Verder langs de rivierroute onthult het Dock of the Navy een dynamisch landschap, gekenmerkt door traditionele boten, de moderne cruiseterminal en de brug die de oostelijke horizon definieert. Deze plek illustreert hoe de waterkant van de hoofdstad zichzelf heeft heruitgevonden, nieuwe dynamieken omarmt zonder de historische verbinding met de bevaarbare wateren die de metropool omgeven te verliezen.
 
-![Graffiti op de steiger](/media/2026/12/.trashed-1799617002-IMG_20261211_102545958_HDR_AE-1.jpg "Graffiti op de kade, onderweg naar Jardim do Tabaco.")
+![Graffiti op de steiger](/media/2026/12/.trashed-1799617002-IMG_20261211_102545958_HDR_AE-2.jpg "Graffiti op de kade, onderweg naar Jardim do Tabaco.")
 
 Aan het eind van de middag loopt de route rustig richting Cais do Sodré en de Santo Amaro-steiger, strategisch gelegen onder de imposante brug 25 de Abril. Terwijl de zon langzaam ondergaat boven de rivier en het water goudkleurig kleurt, eindigt de dag met een typische maaltijd in een plaatselijke taverne, waarbij je geniet van een smakelijke gegrilde zwaardvis en zwaardvis.
 
-![Tobacco Garden Dock](/media/2026/12/.trashed-1799617009-IMG_20261211_102707307_HDR_AE-1.jpg "Jardim do Tabaco-dok, met het Pantheon op de achtergrond.")
+![Tobacco Garden Dock](/media/2026/12/.trashed-1799617009-IMG_20261211_102707307_HDR_AE-2.jpg "Jardim do Tabaco-dok, met het Pantheon op de achtergrond.")
 
 Om de ervaring van de eerste dag te verdiepen, is het de moeite waard om een concreet gevolg van deze stedelijke oversteek te beschrijven: de fysieke en zintuiglijke overgang tussen de strikte geometrie van Baixa en de maritieme drukte van Cais do Sodré.
 
-![Handelsplein](/media/2026/12/IMG_20260425_131658406_HDR_AE-1.jpg "Handelsplein.")
+![Handelsplein](/media/2026/12/IMG_20260425_131658406_HDR_AE-2.jpg "Handelsplein.")
 
 Een praktisch voorbeeld van deze dynamiek is direct na het oversteken van de Rua Augusta, wanneer bezoekers besluiten de orthogonale route te verlaten en de Rua da Rosa of Rua de São Paulo op te gaan, waarbij ze getuige zijn van de onmiddellijke transformatie van de traditionele haberniturenwinkel en eeuwenoude hoedenwinkel naar hedendaagse gastronomische markten, zoals de beroemde Mercado da Ribeira.
 
-![Kolomkade](/media/2026/12/IMG_20260425_131947312_HDR_AE-1.jpg "Cais das Colunas.")
+![Kolomkade](/media/2026/12/IMG_20260425_131947312_HDR_AE-2.jpg "Cais das Colunas.")
 
 Deze transformatie betekent geen breuk, maar eerder een natuurlijke evolutie van de rivieras, waar de oude kurk- en vismagazijnen zijn omgebouwd tot centra van culinaire innovatie zonder ooit de fysieke nabijheid van de banden van de stamhoofden te verliezen die de twee oevers van de monding blijven verbinden. De wandeling langs de Ribeira das Naus illustreert deze symbiose perfect.
 
-![Meeuwen op de steiger](/media/2026/12/IMG_20260425_134208186_HDR_AE-1.jpg "Meeuwen op de pier, naast de Taag.")
+![Meeuwen op de steiger](/media/2026/12/IMG_20260425_134208186_HDR_AE-2.jpg "Meeuwen op de pier, naast de Taag.")
 
 De oude scheepswerf waar de karavels van de Discoveries werden gebouwd, is tegenwoordig uitgegroeid tot een uitgestrekt stedelijk gazon waar inwoners en bezoekers van Lissabon dezelfde rustruimte delen, met hun voeten bijna het water raken bij hoogwater. Deze verandering in stedelijk grondgebruik heeft een directe consequentie gehad voor het gedrag van burgers: het herstel van de rivieroever als een echte buitenwoonkamer.
 
@@ -100,15 +100,15 @@ Aan het einde van deze tweede dag vertaalt fysieke vermoeidheid in de benen zich
 
 De uitzichtpunten van Alfama zijn voortgekomen uit de oude militaire vestingwerken en middeleeuwse uitkijkpunten over de Taag. Met stedelijke ontwikkeling en wederopbouw na de aardbeving werden deze verdedigingsbolwerken omgevormd tot openbare ruimtes voor bevoorrechte contemplatie.
 
-![Kasteel São Jorge](/media/2026/12/.trashed-1799698265-IMG_20261212_111526153_HDR_AE-1.jpg "Kasteel São Jorge, gezien vanaf de Alfama-heuvel.")
+![Kasteel São Jorge](/media/2026/12/.trashed-1799698265-IMG_20261212_111526153_HDR_AE-2.jpg "Kasteel São Jorge, gezien vanaf de Alfama-heuvel.")
 
-![Groene muziekpadawan met muurschildering](/media/2026/12/.trashed-1799698265-IMG_20261212_111841188_HDR_AE-1.jpg "Groene muziektent met muurschildering, in Alfama.")
+![Groene muziekpadawan met muurschildering](/media/2026/12/.trashed-1799698265-IMG_20261212_111841188_HDR_AE-2.jpg "Groene muziektent met muurschildering, in Alfama.")
 
-![Alfama Street](/media/2026/12/.trashed-1799698265-IMG_20261212_114400666_HDR_AE-1.jpg "Alfamastraat met tegels.")
+![Alfama Street](/media/2026/12/.trashed-1799698265-IMG_20261212_114400666_HDR_AE-2.jpg "Alfamastraat met tegels.")
 
-![Muurschildering door Argentina Santos](/media/2026/12/.trashed-1799698267-IMG_20261212_120353569_HDR_AE-1.jpg "Muurschildering gewijd aan fadozanger Argentina Santos.")
+![Muurschildering door Argentina Santos](/media/2026/12/.trashed-1799698267-IMG_20261212_120353569_HDR_AE-2.jpg "Muurschildering gewijd aan fadozanger Argentina Santos.")
 
-![Cruiseschip gezien vanaf Alfama](/media/2026/12/IMG_20261212_114905320_HDR_AE-1.jpg "Cruiseschip gezien vanuit Alfama.")
+![Cruiseschip gezien vanaf Alfama](/media/2026/12/IMG_20261212_114905320_HDR_AE-2.jpg "Cruiseschip gezien vanuit Alfama.")
 
 ## Dag 3 — Belém
 
@@ -144,39 +144,39 @@ Een praktisch voorbeeld van deze symbiose is te zien bij schemering, wanneer tie
 
 Deze langzame afsluiting van de reis laat zien dat Belém zich niet uitput in de statische beschouwing van monumenten uit het verleden, maar juist fungeert als een levend laboratorium waar het Manuelijnse erfgoed dagelijks in dialoog staat met de architectonische en culturele hedendaagse cultuur van Lissabon, wat bewijst dat de rivier nog steeds de grote meester is van de stedelijke identiteit van de Portugese hoofdstad.
 
-![Empire Square Garden](/media/2026/12/.trashed-1799864640-IMG_20261214_145232857_HDR_AE-1.jpg "Jardim da Praça do Império, met de zeepaardjes.")
+![Empire Square Garden](/media/2026/12/.trashed-1799864640-IMG_20261214_145232857_HDR_AE-2.jpg "Jardim da Praça do Império, met de zeepaardjes.")
 
-![Belém Dock](/media/2026/12/.trashed-1799864641-IMG_20261214_150407163_HDR_AE-1.jpg "Dok van Belém.")
+![Belém Dock](/media/2026/12/.trashed-1799864641-IMG_20261214_150407163_HDR_AE-2.jpg "Dok van Belém.")
 
-![Brug van 25 april](/media/2026/12/.trashed-1799864659-IMG_20261214_151008859_HDR_AE-1.jpg "25 de Abril-brug, uitzicht op Belém.")
+![Brug van 25 april](/media/2026/12/.trashed-1799864659-IMG_20261214_151008859_HDR_AE-2.jpg "25 de Abril-brug, uitzicht op Belém.")
 
-![Patroon van ontdekkingen](/media/2026/12/IMG_20261214_150154752_HDR_AE-1.jpg "Monument voor de ontdekkingen.")
+![Patroon van ontdekkingen](/media/2026/12/IMG_20261214_150154752_HDR_AE-2.jpg "Monument voor de ontdekkingen.")
 
 ## Dag 4 — Het nieuwe Lissabon
 
 De laatste dag van ons reisschema brengt ons rechtstreeks naar het hedendaagse Lissabon en de bredere horizonten die zich openen bij de monding van de grote rivier. We begonnen heel vroeg bij Parque das Nações, het oostelijke gebied dat het oude industriële gebied van Expo 98 transformeerde tot een centrum van moderne architectuur, grote groene ruimtes en ontspannen promenades langs de rivier.
 
-![Vasco da Gama-brug](/media/2026/12/.trashed-1799801547-IMG_20261213_154522011_HDR_AE-1.jpg "Vasco da Gama-brug, gezien vanaf Parque das Nações.")
+![Vasco da Gama-brug](/media/2026/12/.trashed-1799801547-IMG_20261213_154522011_HDR_AE-2.jpg "Vasco da Gama-brug, gezien vanaf Parque das Nações.")
 
 Hier bieden de grootsheid van de Vasco da Gama-toren en de lichtheid van de kabelbaan een totaal ander perspectief dan wat we in de steile steegjes van Alfama in voorgaande dagen aantrofden.
 
 Als we de route door hetzelfde oostelijke gebied voortzetten, strekt de imposante Vasco da Gama-brug zich als een eindeloze lijn over het water van de Teag uit die het landschap naar het noordoosten lijkt af te sluiten en de oevers met indrukwekkende techniek verbindt.
 
-![Parque das Nações](/media/2026/12/.trashed-1799801554-IMG_20261213_161319069_HDR_AE-1.jpg "Parque das Nações, met de torens en de gele bol.")
+![Parque das Nações](/media/2026/12/.trashed-1799801554-IMG_20261213_161319069_HDR_AE-2.jpg "Parque das Nações, met de torens en de gele bol.")
 
 Deze open setting staat in direct contrast met het volgende bezoek aan het Colombo Shopping Center, een van de grootste commerciële en recreatieve ruimtes op het Iberisch Schiereiland, waar kunstverlichting, internationale winkels en roltrappen de meest stedelijke en consumentistische kant van de moderne hoofdstad onthullen.
 
-![Carcavelos Strand](/media/2026/12/IMG_20260505_125456778_HDR_AE-1.jpg "Carcavelos-strand.")
+![Carcavelos Strand](/media/2026/12/IMG_20260505_125456778_HDR_AE-2.jpg "Carcavelos-strand.")
 
 Om de middag en de vierdaagse cyclus af te sluiten, namen we de gebruikelijke route richting de Cascais-lijn, met stops op Carcavelos of Oeiras Beach om dezelfde Atlantische wind te voelen die
 
 Zeevaarders staken de grens over in de 16e eeuw.
 
-![Colombo Winkelcentrum](/media/2026/12/IMG_20260507_114302048_HDR_AE-1.jpg "Colombo-winkelcentrum.")
+![Colombo Winkelcentrum](/media/2026/12/IMG_20260507_114302048_HDR_AE-2.jpg "Colombo-winkelcentrum.")
 
 Zitten op het terras met de oceaan voor je en de ondergaande zon nodigt je uit om van een moment van absolute rust te genieten en zo onze reis langs beide kanten van de Portugese hoofdstad af te sluiten.
 
-![Parque das Nações kabelbaan](/media/2026/12/IMG_20260508_150859412_HDR_AE-1.jpg "Kabelbaan Parque das Nações, met de Vasco da Gama-brug.")
+![Parque das Nações kabelbaan](/media/2026/12/IMG_20260508_150859412_HDR_AE-2.jpg "Kabelbaan Parque das Nações, met de Vasco da Gama-brug.")
 
 De vierde dag onthult de architectonische moderniteit van Lissabon verder met een lang bezoek aan het Oceanarium, waar de mariene diepten tot leven komen in het hart van Parque das Nações. Deze kolossale structuur brengt bezoekers dichter bij wereldwijde oceaanecosystemen via gigantische tanks die milieubewustzijn en het behoud van de zeeën bevorderen.
 
